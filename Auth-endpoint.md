@@ -15,3 +15,5 @@ If the login fails, the API will respond with an error message which you should 
 6. Use the Token for Subsequent Requests:
 
 For subsequent API requests that require authentication, include the token in the request headers (usually as a Bearer token).
+
+Note: This is a very basic example. In a production environment, you should handle errors more gracefully and ensure that the token is stored and transmitted securely. Additionally, consider implementing CSRF protection and using HTTPS to protect the data in transit.
